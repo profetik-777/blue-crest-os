@@ -55,6 +55,7 @@ modules:
     - network-manager-applet
     - nm-connection-editor
     - firewall-config
+    - system-config-printer
     - xdg-user-dirs
     - upower
     - podman
