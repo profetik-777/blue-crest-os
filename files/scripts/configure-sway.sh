@@ -10,7 +10,7 @@ done
 chmod 0755 /usr/bin/bluecrest-* /usr/bin/wallpaper-picker
 python3 -c 'import curses'
 foot --check-config --config /etc/xdg/foot/foot.ini
-# SDDM remembers an existing user's previous session; select Sway at login.
+# Start the configured display manager at boot.
 systemctl set-default graphical.target
 
 bash -n /etc/profile.d/90-bluecrest-yazi.sh

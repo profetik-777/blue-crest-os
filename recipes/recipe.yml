@@ -14,6 +14,8 @@ modules:
     - sway-config-fedora
     - sway-systemd
     - sddm-wayland-sway
+    - greetd
+    - tuigreet
     - foot
     - terminator
     - kitty
@@ -210,8 +212,10 @@ modules:
   - configure-sway.sh
 - type: systemd
   system:
-    enabled:
+    disabled:
     - sddm.service
+    enabled:
+    - greetd.service
     - tailscaled.service
     - docker.socket
     - podman.socket
